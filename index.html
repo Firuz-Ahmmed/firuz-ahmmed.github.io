@@ -1,285 +1,176 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Firuz Ahmmed</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Firuz Ahmmed | Software Engineer</title>
+<meta name="description" content="Firuz Ahmmed is a software engineer working across web development with Laravel, Vue.js and ASP.NET, and software quality assurance.">
+<meta property="og:title" content="Firuz Ahmmed | Software Engineer">
+<meta property="og:description" content="Web development and software quality assurance.">
+<meta property="og:image" content="https://firuz-ahmmed.github.io/images/about.webp">
+<meta name="theme-color" content="#d94a1c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f4562b'/%3E%3Cpath d='M10 7h13v5h-7v3h6v5h-6v6h-6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap">
+<link rel="preload" as="image" href="images/hero.webp">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!--- start header design -->
-    <div id="preloader">
-        <div class="spinner"></div>
-    </div>
-    <header class="header">
-            <a href="#home" class="logo">Firuz Ahmmed</a>
-            <i class="fa-solid fa-bars" id="menu-icon"></i>
-            <nav class="navbar">
-                <a href="#home" class="active">Home</a>
-                <a href="#about">About</a>
-                <a href="#services">Services</a>
-                <a href="#portfolio">Portfolio</a>
-                <!-- <a href="#blogpost">Blog Post</a> -->
-                <a href="#contact">Contact</a>
-            </nav>
-    </header>
-<!--- End header design -->
-<!--Home section design start-->
-<section class="home" id="home">
-    <div class="home-content">
-        <h3>Hello, It's Me</h3>
-        <h1>Firuz Ahmmed(フィルずアハメッド)</h1>
-        <h3>And I'm a  <span class="multiple-text">Fullstack Developer</span></h3>
-        <p>Results-driven Software Engineer with expertise in software quality assurance and web development, focused on delivering precise, innovative solutions that enhance operational efficiency and drive success.</p>
-        <div class="social-media">
-            <a href="https://www.facebook.com/iamfiruz70"><i class="fa-brands fa-facebook"></i></a>
-            <a href="https://www.linkedin.com/in/firuz-ahmmed"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="https://github.com/firuz-ahmmed"><i class="fa-brands fa-github"></i></a>
-        </div>
-        <a href="/cv/Firuz Ahmmed..pdf" class="btn">Download CV</a>
-    </div>
-    <div class="home-img">
-        <img src="images/firuz1.png" alt="Firuz Picture">
-    </div>
+<a class="skip" href="#about">Skip to content</a>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10" fill="none" stroke="currentColor" stroke-width="2.4"/></symbol>
+  <symbol id="burst" viewBox="0 0 24 24"><path d="M12 2v7M12 15v7M2 12h7M15 12h7M5 5l5 5M14 14l5 5M19 5l-5 5M10 14l-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+</svg>
 
+<div class="curtain" aria-hidden="true"><span class="curtain-count">0</span></div>
+
+<header class="header">
+  <a href="#home" class="logo">Firuz Ahmmed</a>
+  <nav class="nav" aria-label="Main">
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services <sup>(03)</sup></a>
+    <a href="#work">Work <sup>(07)</sup></a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+
+<div class="menu" id="menu" inert>
+  <nav class="menu-links" aria-label="Menu">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="menu-foot">
+    <a href="https://github.com/firuz-ahmmed">GitHub</a>
+    <a href="https://www.linkedin.com/in/firuz-ahmmed">LinkedIn</a>
+    <a href="https://www.facebook.com/iamfiruz70">Facebook</a>
+  </div>
+</div>
+
+<main>
+<section class="hero" id="home">
+  <h1 class="sr">Firuz Ahmmed, Software Engineer</h1>
+  <div class="grid-lines" aria-hidden="true"></div>
+  <div class="ghost" aria-hidden="true" data-split>AHMMED</div>
+  <div class="portrait"><img src="images/hero.webp" width="990" height="1100" alt="Portrait of Firuz Ahmmed in a navy suit and glasses"></div>
+
+  <p class="tagline">I build web applications, and I test them until they work the way they should</p>
+
+  <a class="polaroid" href="#work" aria-label="See selected work">
+    <span class="polaroid-img"></span>
+    <span class="polaroid-cap"><span><svg><use href="#burst"/></svg><b class="p-name">Laravel + Vue</b></span><span class="p-type">/Full stack</span></span>
+  </a>
+
+  <div class="hero-name" aria-hidden="true">
+    <span class="year">&copy;<span data-year>2026</span></span>
+    <span class="name" data-split>FIRUZ</span>
+  </div>
+
+  <a class="talk" href="#contact">
+    <img src="images/thumb.webp" width="90" height="105" alt="">
+    <span class="talk-text"><small>Let’s talk</small><strong>Firuz Ahmmed</strong><span>Software Engineer</span></span>
+    <svg class="talk-burst"><use href="#burst"/></svg>
+    <span class="talk-go"><svg><use href="#arrow"/></svg></span>
+  </a>
 </section>
-<!--Home section design End-->
 
+<div class="page">
+  <div class="marquee" aria-hidden="true"><div class="marquee-track">
+    <span>Laravel</span><span>Vue.js</span><span>ASP.NET</span><span>PHP</span><span>C#</span><span>JavaScript</span><span>MySQL</span><span>Tailwind CSS</span><span>Test cases</span>
+  </div></div>
 
-<!--About section start-->
-<section class="about" id="about">
-    <div class="about-img">
-        <img src="images/firuz.jfif" alt="Traveling Picture">
-    </div>
-
-    <div class="about-content">
-        <h2 class="heading">About <span>Me</span></h2>
-        <p>
-            I am a results-driven Software Engineer with a strong background in software quality assurance and web development. 
-            With a Bachelor’s degree in Computer Science and Engineering from East West University, I have honed my technical 
-            expertise and problem-solving skills through hands-on experience in various industries. My professional journey has 
-            equipped me with a comprehensive understanding of modern development frameworks, database management, and version 
-            control systems.
-        </p>
-        <p>
-            I am proficient in multiple programming languages, including C, C++, PHP, C#, and JavaScript, and have extensive 
-            experience with frameworks such as Laravel, Vue.js, and ASP.NET. My technical toolkit also includes expertise in API 
-            development, jQuery, Ajax, and modern CSS frameworks like Tailwind CSS and Bootstrap. Additionally, I am skilled in 
-            managing databases using MySQL, pgSQL, and Oracle, and I maintain code integrity through version control systems like 
-            Git, GitHub, and GitLab.
-        </p>
-        <p>
-            I thrive in collaborative environments, consistently ensuring that projects meet and exceed quality standards. My 
-            commitment to continuous learning and passion for technology drive me to stay updated with industry trends, enabling 
-            me to deliver innovative and effective solutions.
-        </p>
-        <h3><span>Key</span> Skills</h3>
-        <ul>
-            <li><strong>Programming Languages:</strong> C, C++, PHP, C#, JavaScript</li>
-            <li><strong>Frameworks:</strong> Laravel, Vue.js, ASP.NET, Entity Framework</li>
-            <li><strong>Libraries & Tools:</strong> API, Axios, jQuery, Ajax, Tailwind CSS, Bootstrap</li>
-            <li><strong>Database Management:</strong> MySQL, pgSQL, Oracle</li>
-            <li><strong>Version Control:</strong> Git, GitHub, GitLab</li>
-            <li><strong>Task Management:</strong> Backlog</li>
-        </ul>
-        
-
-</section>
-<!--About section End-->
-
-
-<!--Service section Start-->
-<section class="services" id="services">
-    <h2 class="heading">My <span>Services</span></h2>
-    <div class="services-container">
-
-        <div class="services-box">
-            <i class="fa-solid fa-code"></i>
-            <h3>Backend Development</h3>
-            <p>With hands-on experience in various programming languages and frameworks such as PHP, Laravel, ASP.NET, and C#, I create dynamic, scalable, and secure web applications tailored to meet client needs. My work includes developing complete solutions from backend logic to user interface design.</p>
-            <!-- <a href="#" class="btn">Read More</a> -->
-
-        </div>
-
-        <div class="services-box">
-            <i class="fa-solid fa-bug"></i>
-            <h3>SQA</h3>
-            <p>As a Software Engineer in SQA, I ensure that web projects meet the highest standards of quality. My role involves writing effective test cases, identifying and fixing bugs, and validating that every product aligns with client specifications, ensuring a flawless user experience.</p>
-            <!-- <a href="#" class="btn">Read More</a> -->
-
-        </div>
-        <div class="services-box">
-            <i class="fa-solid fa-palette"></i>
-            <h3>Frontend Development</h3>
-            <p>Specializing in modern frontend technologies like Vue.js, tailwindcss, and Bootstrap, I craft responsive and visually appealing user interfaces. My focus is on creating seamless and interactive experiences that not only look great but also function smoothly across all devices.</p>
-            <!-- <a href="#" class="btn">Read More</a> -->
-
-        </div>
-    </div>
-
-</section>
-<!--Service section End-->
-
-<!--Portfolio section start-->
-<section class="portfolio" id="portfolio">
-    <h2 class="heading">Latest <span>Projects</span></h2>
-
-    <div class="portfolio-container">
-      <div class="portfolio-box">
-        <img src="images/LaravelWithVue3Project.png" alt="LaravelWithVue3Project">
-        <div class="portfolio-layer">
-          <h4>Laravel & Vue</h4>
-          <p>This repository demonstrates the integration of Laravel with Vue.js 3 in a modern web application setup. The project uses Laravel for the backend and Vue.js for the frontend.</p>
-          <a href="https://github.com/Firuz-Ahmmed/Laravel11-With-Vuejs3"><i class="fa-solid fa-link"></i></a>
-        </div>
+  <section class="about light" id="about">
+    <p class="statement">I’m a software engineer who works on both sides of a release: writing the web application, and finding what’s wrong with it before your users do.</p>
+    <div class="about-grid">
+      <figure class="about-photo"><img src="images/about.webp" width="820" height="984" loading="lazy" alt="Firuz giving a thumbs up in front of a red and black mural"></figure>
+      <div class="about-body">
+        <p class="jp" lang="ja">フィルズ・アハメッド</p>
+        <p>I have a Bachelor’s degree in Computer Science and Engineering from East West University. Since then I’ve worked in web development and software quality assurance, with clients’ specifications as the measure of whether something is done.</p>
+        <p>I work in Bangla, in English at a business level, and in Japanese at a basic conversational level (around N4).</p>
+        <dl class="skills">
+          <div><dt>Languages</dt><dd>C, C++, PHP, C#, JavaScript</dd></div>
+          <div><dt>Frameworks</dt><dd>Laravel, Vue.js, ASP.NET, Entity Framework</dd></div>
+          <div><dt>Front end</dt><dd>Tailwind CSS, Bootstrap, jQuery, Ajax, Axios</dd></div>
+          <div><dt>Databases</dt><dd>MySQL, PostgreSQL, Oracle</dd></div>
+          <div><dt>Workflow</dt><dd>Git, GitHub, GitLab, Backlog</dd></div>
+        </dl>
+        <a class="btn" href="cv/Firuz%20Ahmmed..pdf" download>Download CV <svg><use href="#arrow"/></svg></a>
       </div>
-
-      <div class="portfolio-box">
-        <img src="images/firuz.jpeg" alt="">
-        <div class="portfolio-layer">
-          <h4>Web Development</h4>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil, fugiat? Magni, aperiam quas. Iure, dolore.</p>
-          <a href="#"><i class="fa-solid fa-link"></i></a>
-        </div>
-      </div>
-      <div class="portfolio-box">
-        <img src="images/firuz.jpeg" alt="">
-        <div class="portfolio-layer">
-          <h4>Web Development</h4>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil, fugiat? Magni, aperiam quas. Iure, dolore.</p>
-          <a href="#"><i class="fa-solid fa-link"></i></a>
-        </div>
-      </div>
-      
-      <!-- Add more portfolio boxes as needed -->
     </div>
   </section>
 
-<!--Portfolio section End-->
-<!--Blog Section Start-->
-<!-- <section class="portfolio" id="blogpost">
-    <h2 class="heading">Latest <span>Blog Post</span></h2>
-
-    <div class="portfolio-container">
-
-        <div class="portfolio-box">
-            <img src="images/firuz.jpeg" alt="">
-            <div class="portfolio-layer">
-                <h4>Web Development</h4>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil, fugiat? Magni, aperiam quas. Iure, dolore. Nihil, fugiat? Magni, aperiam quas. Iure, dolore.</p>
-                <a href="#"><i class="fa-solid fa-link"></i></a>
-            </div>
-
-        </div>
-        <div class="portfolio-box">
-            <img src="images/firuz.jpeg" alt="">
-            <div class="portfolio-layer">
-                <h4>Web Development</h4>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil, fugiat? Magni, aperiam quas. Iure, dolore. Nihil, fugiat? Magni, aperiam quas. Iure, dolore.</p>
-                <a href="#"><i class="fa-solid fa-link"></i></a>
-            </div>
-
-        </div>
-        <div class="portfolio-box">
-            <img src="images/firuz.jpeg" alt="">
-            <div class="portfolio-layer">
-                <h4>Web Development</h4>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil, fugiat? Magni, aperiam quas. Iure, dolore. Nihil, fugiat? Magni, aperiam quas. Iure, dolore.</p>
-                <a href="#"><i class="fa-solid fa-link"></i></a>
-            </div>
-
-        </div>
-        <div class="portfolio-box">
-            <img src="images/firuz.jpeg" alt="">
-            <div class="portfolio-layer">
-                <h4>Web Development</h4>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil, fugiat? Magni, aperiam quas. Iure, dolore. Nihil, fugiat? Magni, aperiam quas. Iure, dolore.</p>
-                <a href="#"><i class="fa-solid fa-link"></i></a>
-            </div>
-
-        </div>
-        <div class="portfolio-box">
-            <img src="images/firuz.jpeg" alt="">
-            <div class="portfolio-layer">
-                <h4>Web Development</h4>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil, fugiat? Magni, aperiam quas. Iure, dolore. Nihil, fugiat? Magni, aperiam quas. Iure, dolore.</p>
-                <a href="#"><i class="fa-solid fa-link"></i></a>
-            </div>
-
-        </div>
-        <div class="portfolio-box">
-            <img src="images/firuz.jpeg" alt="">
-            <div class="portfolio-layer">
-                <h4>Web Development</h4>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil, fugiat? Magni, aperiam quas. Iure, dolore. Nihil, fugiat? Magni, aperiam quas. Iure, dolore.</p>
-                <a href="#"><i class="fa-solid fa-link"></i></a>
-            </div>
-
-        </div>
-        <div class="portfolio-box">
-            <img src="images/firuz.jpeg" alt="">
-            <div class="portfolio-layer">
-                <h4>Web Development</h4>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil, fugiat? Magni, aperiam quas. Iure, dolore. Nihil, fugiat? Magni, aperiam quas. Iure, dolore.</p>
-                <a href="#"><i class="fa-solid fa-link"></i></a>
-            </div>
-
-        </div>
-
+  <section class="services dark" id="services">
+    <h2 class="title" data-lines>What I do</h2>
+    <div class="service">
+      <h3>Backend development</h3>
+      <div><p>Secure, scalable web applications in PHP, Laravel, C# and ASP.NET, from the database and API up to the interface.</p><ul><li>Laravel</li><li>ASP.NET</li><li>REST APIs</li><li>SQL</li></ul></div>
     </div>
-</section> -->
-<!--Blog Section end-->
-<!--Contact section start-->
-<section class="contact" id="contact">
-    <h2 class="heading">Contact <span>Me</span></h2>
-
-    <form action="#" id="contactForm">
-        <div class="input-box">
-            <input type="text" name="name" id="name" placeholder="Full Name" required>
-            <input type="email" name="email" id="email" placeholder="Email Address" required>
-        </div>
-        <div class="input-box">
-            <input type="text" name="phone" id="phone" placeholder="Mobile Number" onkeypress="return /[0-9]/i.test(event.key)" onpaste="return false">
-            <input type="text" name="subject" id="subject" placeholder="Email Subject" required>
-        </div>
-        <textarea name="message" id="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
-        <!--<button class="btn btn-primary" type="button" onclick="sendMail()">Submit</button> -->
-    </form>
-</section>
-
-
-<!--Contact section End-->
-
-<!--Footer section Start-->
-
-<footer class="footer">
-    <div class="footer-text">
-        <p>Copyright &copy; 2024 by Firuz Ahmmed. All Rights Reserved.</p>
+    <div class="service">
+      <h3>Frontend development</h3>
+      <div><p>Responsive, interactive interfaces that look right and run smoothly on every screen size.</p><ul><li>Vue.js</li><li>Tailwind CSS</li><li>Bootstrap</li></ul></div>
     </div>
-    <div class="footer-iconTop">
-        <a href="#home"><i class="fa-solid fa-angles-up"></i></a>
+    <div class="service">
+      <h3>Quality assurance</h3>
+      <div><p>Clear test cases and checklists, bugs found and fixed, and each release checked against the client’s specification.</p><ul><li>Test cases</li><li>Bug fixing</li><li>Spec review</li></ul></div>
     </div>
+  </section>
 
-</footer>
+  <section class="work light" id="work">
+    <h2 class="title" data-lines>Selected work</h2>
+    <div class="work-grid"></div>
+    <noscript><p>See my projects on <a href="https://github.com/firuz-ahmmed">GitHub</a>.</p></noscript>
+  </section>
 
+  <section class="experience light" id="experience">
+    <h2 class="title" data-lines>Experience</h2>
+    <ol>
+      <li><span class="when">2019 – Present</span><div><h3>Software Engineer, SQA</h3><p class="where">ColgisBD Limited</p></div><p>Writing test cases and checklists, fixing bugs, and verifying web projects against client specifications.</p></li>
+      <li><span class="when">2018 – 2019</span><div><h3>B-JET trainee</h3><p class="where">Bangladesh-Japan ICT Engineers Training</p></div><p>Japanese language, culture and business manners, alongside programming and ICT training.</p></li>
+      <li><span class="when">2018</span><div><h3>Junior Software Engineer</h3><p class="where">Next IT Limited</p></div><p>Web applications with AngularJS, Web API and C#, backed by MSSQL, Oracle and MySQL.</p></li>
+      <li><span class="when">2013 – 2017</span><div><h3>BSc, Computer Science and Engineering</h3><p class="where">East West University</p></div><p>Thesis: a soil disease detection system built on embedded sensors with an Android app.</p></li>
+    </ol>
+  </section>
 
-<!--Footer section End-->
-<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-<!--smptjs cdn-->
-<script type="text/javascript"
-        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
-</script>
-<script src="https://unpkg.com/scrollreveal"></script>
-<script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-<!--MainJs-->
-    <script src="js/script.js"></script>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script type="text/javascript">
-        (function(){
-           emailjs.init("m0MNsT9j2pKACrhmv");
-        })();
-     </script>
+  <section class="contact dark" id="contact">
+    <svg class="arcs" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4562b" stop-opacity="0"/><stop offset=".5" stop-color="#ff8a3d"/><stop offset="1" stop-color="#f4562b" stop-opacity="0"/></linearGradient></defs>
+      <g fill="none" stroke="url(#g)" stroke-width="2.5"><path d="M-80 640C120 680 300 800 380 980"/><path d="M-80 740C60 770 180 860 230 980"/><path d="M820-60C1080 120 1330 420 1400 960"/><path d="M1010-60C1230 90 1440 300 1540 620"/></g>
+    </svg>
+    <h2 class="title big" data-lines>Let’s talk</h2>
+    <div class="contact-grid">
+      <div class="contact-side">
+        <p>Have a project to build, or one that needs testing? Tell me about it.</p>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/firuz-ahmmed">LinkedIn <svg><use href="#arrow"/></svg></a></li>
+          <li><a href="https://github.com/firuz-ahmmed">GitHub <svg><use href="#arrow"/></svg></a></li>
+          <li><a href="https://www.facebook.com/iamfiruz70">Facebook <svg><use href="#arrow"/></svg></a></li>
+        </ul>
+      </div>
+      <form id="contactForm">
+        <label>Name<input type="text" name="name" autocomplete="name" required></label>
+        <label>Email<input type="email" name="email" autocomplete="email" required></label>
+        <label>Phone (optional)<input type="tel" name="phone" autocomplete="tel"></label>
+        <label>Subject<input type="text" name="subject" required></label>
+        <label class="full">Message<textarea name="message" rows="4" required></textarea></label>
+        <button class="btn" type="submit">Send message <svg><use href="#arrow"/></svg></button>
+        <p class="form-status" role="status"></p>
+      </form>
+    </div>
+    <footer class="footer"><p>&copy; <span data-year>2026</span> Firuz Ahmmed</p><a href="#home">Back to top</a></footer>
+  </section>
+</div>
+</main>
+
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" async></script>
 </body>
 </html>
