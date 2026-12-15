@@ -1,34 +1,9 @@
-/* ---------- Projects: edit this list to add or change work ---------- */
-const GH = 'https://github.com/Firuz-Ahmmed/';
-const projects = [
-  { name: 'Laravel + Vue', type: 'Full stack', title: 'Laravel 11 and Vue 3 CRUD', img: 'laravel-vue.webp', url: GH + 'Laravel11-With-Vuejs3',
-    text: 'A working setup for using Vue 3 as the front end of a Laravel 11 application, shown through a small posts manager.', tools: 'Laravel, Vue.js' },
-  { name: 'Todo', type: 'API', title: 'Todo list with JWT', img: 'todo-jwt.svg', url: GH + 'PHP-Laravel/tree/main/Module-21/Assignment/TodoWithJWT',
-    text: 'A task list with token-based sign-in.', tools: 'Laravel, JWT, Postman' },
-  { name: 'Bidding', type: 'Web app', title: 'Online bidding system', img: 'bidding.svg', url: GH + 'Online-bidding-System',
-    text: 'An auction site where people list products and bid on them.', tools: 'PHP, MySQL, jQuery, Bootstrap' },
-  { name: 'Employees', type: 'Web app', title: 'Employee register', img: 'employee.svg', url: GH + 'WebAPI_MVC_Entity_CRUD',
-    text: 'Employee records managed through an MVC front end and a Web API.', tools: 'ASP.NET MVC, Entity Framework, SQL Server' },
-  { name: 'Garments', type: 'ERP', title: 'Garments ERP', img: 'garments-erp.svg', url: 'http://www.nextit.com.bd/garments.html',
-    text: 'An ERP for the textile industry, worked on at Next IT.', tools: 'ASP.NET MVC, Web API, AngularJS, MySQL' },
-  { name: 'Soil', type: 'IoT', title: 'Soil disease detection', img: 'soil.svg', url: 'http://dspace.ewubd.edu/handle/123456789/2598',
-    text: 'Thesis project: temperature, pH and moisture sensors reporting to an Android app.', tools: 'Embedded sensors, Java, thinger.io' },
-  { name: 'Grocery', type: 'Frontend', title: 'Grocery list', img: 'grocery.svg', url: GH + 'GroceryList-VueJS',
-    text: 'A simple shopping list built with Vue.', tools: 'Vue.js, Bootstrap' },
-];
-
 const $ = (s, c = document) => c.querySelector(s);
 const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 const root = document.documentElement;
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---------- Build repeated markup ---------- */
-$('.work-grid').innerHTML = projects.map(p => `
-  <a class="card" href="${p.url}" target="_blank" rel="noopener">
-    <div class="card-img"><img src="images/projects/${p.img}" alt="" loading="lazy"></div>
-    <div class="card-body"><h3>${p.title}<svg aria-hidden="true"><use href="#arrow"/></svg></h3><p>${p.text}</p><small>${p.tools}</small></div>
-  </a>`).join('');
-
 $$('[data-year]').forEach(el => { el.textContent = new Date().getFullYear(); });
 $$('[data-split]').forEach(el => { el.innerHTML = [...el.textContent].map(c => `<span>${c}</span>`).join(''); });
 $$('[data-lines]').forEach(el => { el.innerHTML = `<span class="clip"><span>${el.textContent}</span></span>`; });
@@ -80,13 +55,14 @@ $$('a[href="#home"]').forEach(a => a.addEventListener('click', e => {
   scrollTo({ top: 0, behavior: still ? 'auto' : 'smooth' });
 }));
 
-/* ---------- Hero project card ---------- */
+/* ---------- Hero project card: cycles through the cards in the Work section ---------- */
+const projects = $$('.card').map(c => ({ name: c.dataset.name, type: c.dataset.type, src: $('img', c).getAttribute('src') }));
 const frame = $('.polaroid-img');
 let shown = 0;
 function showProject(i, animate) {
   const p = projects[i], img = new Image();
   img.alt = '';
-  img.src = 'images/projects/' + p.img;
+  img.src = p.src;
   frame.append(img);
   $('.p-name').textContent = p.name;
   $('.p-type').textContent = '/' + p.type;
