@@ -4,6 +4,7 @@
   --soft:#5d5954;
   --line:#d8d6cf;
   --shu:#c9351a;     /* vermilion */
+  --sun:#e3a72f;     /* golden sun behind the hero portrait */
   --ai:#1c2f4a;      /* indigo */
   --m:clamp(22px,6vw,96px);
   --ease:cubic-bezier(.2,.7,.2,1);
@@ -49,7 +50,7 @@ button,input,textarea{font:inherit;color:inherit}
 .hero h1 span{display:block}
 .hero .lead{font-size:clamp(18px,1.5vw,22px);line-height:1.65;max-width:25em;margin:clamp(22px,3vh,36px) 0 10px}
 .hero .lead-ja{color:var(--soft);font-size:15px;margin-bottom:clamp(26px,4vh,44px)}
-.sun{position:relative;width:min(70vh,43vw);aspect-ratio:1;border-radius:50%;background:var(--shu);overflow:hidden;will-change:transform}
+.sun{position:relative;width:min(70vh,43vw);aspect-ratio:1;border-radius:50%;background:var(--sun);overflow:hidden;will-change:transform}
 .sun img{position:absolute;left:0;width:100%;max-width:none;top:9%}
 .tate{writing-mode:vertical-rl;font-family:var(--mincho);font-weight:500;font-size:clamp(20px,1.9vw,30px);letter-spacing:.24em;white-space:nowrap}
 .btns{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center}
